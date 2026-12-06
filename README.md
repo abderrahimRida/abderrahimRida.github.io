@@ -7,6 +7,7 @@ Portfolio d'une seule page, sombre et animé, en français et en anglais (bouton
 - `style.css` : le design.
 - `app.js` : données (projets `P`, parcours `STEPS`, stack `CATS`) et animations. Pour modifier un projet, éditez le tableau `P`.
 - Les icônes viennent de cdn.simpleicons.org ; si une icône manque, un badge texte la remplace.
+- `og-image.png` : vignette 1200x627 affichée quand le lien est partagé (source : `../assets/featured_site.py`).
 - `.nojekyll` : sert les fichiers tels quels.
 
 ## Mise en ligne
